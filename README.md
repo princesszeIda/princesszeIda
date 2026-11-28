@@ -3,5 +3,4 @@
 <br><br><br><br><br><br><br><br>
 
                                                         
-　　　　　　[rentry](https://rentry.co/princesszeIdaa) 　(^ ω ^)　　　[ata](https://riddledbatz.atabook.org/)                  
-
+　　　　　　[rentry](https://rentry.co/princesszeIdaa) 　(^ ω ^)
